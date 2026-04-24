@@ -1,0 +1,3 @@
+spec-lint
+*.exe
+testdata/personal/
