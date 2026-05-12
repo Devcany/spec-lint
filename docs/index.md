@@ -11,8 +11,8 @@ CLI-Tool zur statischen Analyse von Markdown-Specs vor LLM- oder Dev-Uebergabe.
 
 - [Tutorial: Erste Spec linten](tutorial.md) — Einstieg in 5 Minuten
 - [Reference: Checks](reference.md) — Alle Check-Codes, Flags, Exit-Codes, Score-Logik
-- How-To: CI-Integration (folgt)
-- Explanation: Warum Spec-Linting (folgt)
+- [How-To: CI-Integration](how-to/ci-integration.md) — GitHub Actions und Pre-commit Hook
+- [Explanation: Warum Spec-Linting](explanation.md) — Hintergrund und Designentscheidungen
 
 ## Installation
 
